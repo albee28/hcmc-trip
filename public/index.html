@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FBF7EF">
+<title>胡志明市 · 旅行手册</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+:root{
+  --bg:#FBF7EF; --bg2:#F4EEE2; --card:#FFFFFF; --ink:#2B2620; --ink2:#6E6459; --ink3:#9A8F80;
+  --line:#E6DCCB; --line2:#EFE7D9;
+  --d1:#D9663D; --d2:#2F8F80; --d3:#6A5ACD; --d4:#7A7F88;
+  --warn:#B4552A; --warnbg:#FBEDE4;
+  --book:#8A5A2B; --bookbg:#F7EFE0;
+  --shadow:0 1px 2px rgba(70,50,25,.05),0 10px 28px rgba(70,50,25,.07);
+}
+html[data-theme="dark"]{
+  --bg:#111318; --bg2:#171A21; --card:#1B1F27; --ink:#EDE7DC; --ink2:#A29B90; --ink3:#736D64;
+  --line:#2A2F3A; --line2:#232830;
+  --d1:#E8834F; --d2:#4FB3A2; --d3:#8C7DE8; --d4:#8A909B;
+  --warn:#E8834F; --warnbg:#2A211C;
+  --book:#D8A96A; --bookbg:#26221A;
+  --shadow:0 1px 2px rgba(0,0,0,.5),0 10px 28px rgba(0,0,0,.35);
+}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;line-height:1.6;
+  transition:background .45s ease,color .45s ease;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 64px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:.01em}
+
+.hero{padding:36px 4px 22px;position:relative}
+.hero-kicker{font-size:12px;letter-spacing:.16em;color:var(--ink3);text-transform:uppercase}
+.hero h1{
+  font-family:Georgia,"Songti SC","Times New Roman",serif;
+  font-size:40px;line-height:1.1;margin:8px 0 6px;letter-spacing:.02em;
+}
+.hero-sub{font-size:14px;color:var(--ink2)}
+.hero-rule{height:2px;margin-top:18px;background:var(--line);border-radius:2px;position:relative;overflow:hidden}
+.hero-rule::after{content:"";position:absolute;left:0;top:0;height:100%;width:34%;background:var(--d1);border-radius:2px}
+
+.sec{margin-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.sec-num{font-family:Georgia,serif;font-size:13px;color:var(--ink3);letter-spacing:.1em}
+.sec-title{font-size:19px;font-weight:600}
+.sec-note{font-size:12.5px;color:var(--ink3);margin-top:-6px;margin-bottom:12px}
+
+.now{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:20px 18px 18px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.now::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--d1);
+}
+.now-label{font-size:11.5px;letter-spacing:.18em;color:var(--ink3);text-transform:uppercase}
+.now-title{font-size:20px;font-weight:600;margin-top:8px;line-height:1.35}
+.now-sub{font-size:13.5px;color:var(--ink2);margin-top:4px}
+.cd{display:flex;gap:8px;margin-top:16px}
+.cd-u{
+  flex:1;background:var(--bg2);border-radius:12px;padding:10px 4px 8px;text-align:center;
+  border:1px solid var(--line2);
+}
+.cd-u b{
+  display:block;font-family:Georgia,"Times New Roman",serif;font-size:26px;line-height:1;
+  font-variant-numeric:tabular-nums;font-weight:600;letter-spacing:.02em;
+}
+.cd-u em{display:block;font-style:normal;font-size:10.5px;color:var(--ink3);margin-top:5px;letter-spacing:.08em}
+.now-tz{font-size:12px;color:var(--ink3);margin-top:12px;line-height:1.7;border-top:1px dashed var(--line);padding-top:10px}
+
+.mapcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 12px 10px;box-shadow:var(--shadow)}
+.mapbox{width:100%;overflow:visible}
+.handmap{width:100%;height:auto;display:block;overflow:visible}
+.handmap text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-size:10.5px;fill:var(--ink2)}
+.handmap .lbl-key{fill:var(--ink);font-weight:600;font-size:11px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;padding:10px 4px 4px;font-size:12px;color:var(--ink2)}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+
+.bk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bk-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.bk-kind{font-size:11px;letter-spacing:.14em;color:var(--ink3);text-transform:uppercase}
+.bk-badge{font-size:11px;padding:3px 9px;border-radius:20px;background:var(--bg2);color:var(--ink2);border:1px solid var(--line2)}
+.bk-row{display:flex;gap:12px;padding:7px 0;border-top:1px dashed var(--line2);font-size:14px}
+.bk-row:first-of-type{border-top:none}
+.bk-k{color:var(--ink3);min-width:64px;flex:0 0 64px;font-size:13px}
+.bk-v{flex:1;color:var(--ink)}
+.bk-v small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}
+
+.day{margin-bottom:26px}
+.day-head{
+  display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;
+  background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);
+  border-left:4px solid var(--dc);
+}
+.day-date{font-family:Georgia,serif;font-size:15px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.day-title{font-size:14px;color:var(--ink2);flex:1}
+.day-meta{font-size:11.5px;color:var(--ink3);white-space:nowrap}
+
+details.day-map{margin:8px 0 4px}
+details.day-map summary{
+  list-style:none;cursor:pointer;font-size:13px;color:var(--ink2);
+  padding:10px 14px;border-radius:12px;background:var(--bg2);border:1px solid var(--line2);
+  display:flex;align-items:center;gap:8px;
+}
+details.day-map summary::-webkit-details-marker{display:none}
+details.day-map summary::before{content:"▸";color:var(--dc);font-size:12px;transition:transform .2s}
+details.day-map[open] summary::before{transform:rotate(90deg)}
+details.day-map[open] summary{margin-bottom:8px}
+.navlinks{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.btn{
+  display:block;text-align:center;padding:12px 14px;border-radius:12px;
+  background:var(--dc);color:#fff;font-size:14px;font-weight:600;
+  border:none;box-shadow:0 2px 8px rgba(0,0,0,.12);
+}
+html[data-theme="dark"] .btn{color:#12141A}
+
+ol.stops{list-style:none;margin:6px 0 0;padding:0}
+li.stop{display:flex;gap:14px;padding:12px 4px;border-bottom:1px solid var(--line2)}
+li.stop:last-child{border-bottom:none}
+.st-time{
+  flex:0 0 52px;font-family:Georgia,serif;font-size:14px;font-variant-numeric:tabular-nums;
+  color:var(--ink2);padding-top:1px;letter-spacing:.02em;
+}
+.st-time .tz{display:block;font-size:9.5px;color:var(--ink3);letter-spacing:.04em;font-family:-apple-system,sans-serif}
+.st-body{flex:1;min-width:0}
+.st-name{font-size:15px;font-weight:500;display:inline-flex;align-items:center;gap:5px;line-height:1.4}
+.st-name .pin{font-size:11px;color:var(--dc);opacity:.8}
+.st-sub{font-size:12.5px;color:var(--ink3);margin-top:3px;line-height:1.5}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:11px;padding:2px 8px;border-radius:20px;line-height:1.6}
+.tag.book{background:var(--bookbg);color:var(--book);border:1px solid rgba(138,90,43,.2)}
+.tag.warn{background:var(--warnbg);color:var(--warn);border:1px solid rgba(180,85,42,.22)}
+.tag.plain{background:var(--bg2);color:var(--ink3);border:1px solid var(--line2)}
+li.stop.note .st-name{font-weight:400;color:var(--ink2)}
+
+ul.todo{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+ul.todo li{padding:13px 16px 13px 40px;border-bottom:1px solid var(--line2);font-size:14.5px;position:relative;line-height:1.5}
+ul.todo li:last-child{border-bottom:none}
+ul.todo li::before{
+  content:"";position:absolute;left:16px;top:19px;width:9px;height:9px;border-radius:50%;
+  border:1.5px solid var(--ink3);opacity:.55;
+}
+ul.todo li small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}
+
+.tips{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 18px;box-shadow:var(--shadow)}
+.tips dl{margin:0}
+.tips dt{font-size:14px;font-weight:600;margin-top:14px}
+.tips dd{margin:3px 0 14px;font-size:13.5px;color:var(--ink2);line-height:1.6}
+.tips dd:last-child{margin-bottom:16px}
+
+footer{margin-top:44px;text-align:center;font-size:12px;color:var(--ink3);letter-spacing:.06em}
+footer .dot{opacity:.4;margin:0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-kicker">2026.12.25 — 12.28 · 3 人</div>
+    <h1>胡志明市</h1>
+    <div class="hero-sub">4 天 3 晚 · 第一郡 · 全程 Grab</div>
+    <div class="hero-rule"></div>
+  </header>
+
+  <section class="sec" style="margin-top:22px">
+    <div class="now">
+      <div class="now-label">此刻关注</div>
+      <div class="now-title" id="nowTitle">读取中…</div>
+      <div class="now-sub" id="nowSub"></div>
+      <div class="cd">
+        <div class="cd-u"><b id="cdD">0</b><em>天</em></div>
+        <div class="cd-u"><b id="cdH">0</b><em>时</em></div>
+        <div class="cd-u"><b id="cdM">0</b><em>分</em></div>
+        <div class="cd-u"><b id="cdS">0</b><em>秒</em></div>
+      </div>
+      <div class="now-tz" id="nowTz"></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><span class="sec-num">02</span><span class="sec-title">行程总览</span></div>
+    <div class="mapcard">
+      <div class="mapbox" id="overviewMap"></div>
+      <div class="legend">
+        <span><i style="background:var(--d1)"></i>12.25 落地日</span>
+        <span><i style="background:var(--d2)"></i>12.26 第一郡</span>
+        <span><i style="background:var(--d3)"></i>12.27 咖啡与购物</span>
+        <span><i style="background:var(--ink3)"></i>住宿</span>
+      </div>
+      <div class="sec-note" style="margin:8px 4px 2px">示意图，非精确比例。每晚都住 A&amp;EM 西贡酒店。</div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><span class="sec-num">03</span><span class="sec-title">已确认</span></div>
+    <div id="bookings"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><span class="sec-num">04</span><span class="sec-title">逐日行程</span></div>
+    <div class="sec-note">所有时间均为胡志明市时间（UTC+7），比吉隆坡慢 1 小时。点地点名可唤起 Google 地图导航。</div>
+    <div id="days"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><span class="sec-num">05</span><span class="sec-title">待办</span></div>
+    <div class="sec-note">纯清单，不做勾选——多人打开看到的状态不会同步。</div>
+    <ul class="todo" id="todo"></ul>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><span class="sec-num">06</span><span class="sec-title">实用贴士</span></div>
+    <div class="tips"><dl id="tips"></dl></div>
+  </section>
+
+  <footer>胡志明市<span class="dot">·</span>2026.12.25 — 12.28</footer>
+</div>
+
+<script>
+const HOTEL_Q = "A&EM Saigon Hotel, 41 Thu Khoa Huan, District 1, Ho Chi Minh City";
+
+const DAYS = [
+  {
+    date: "2026-12-25", label: "12.25", dow: "周五", hex: "#D9663D",
+    title: "落地日 · 第一郡",
+    vb: "0 0 360 430",
+    stops: [
+      { t:"08:55", name:"吉隆坡 KUL T2 起飞", sub:"AK528 · 3 人 · 飞行 2 小时 10 分", tz:"+08:00", q:"Kuala Lumpur International Airport Terminal 2", tag:"flight" },
+      { t:"10:05", name:"新山一机场 T2 落地", sub:"入境取行李约 70 分钟", q:"Tan Son Nhat International Airport", key:true, x:55, y:62 },
+      { t:"11:30", name:"迷鹅邑咖啡店", sub:"Teddy Bear 主题 · 机场 Grab 约 10 分钟", q:"Me Coffee Go Vap Ho Chi Minh City", x:150, y:34 },
+      { t:"12:45", name:"A&EM 西贡酒店", sub:"寄存行李，14:00 才能进房 · Grab 9.4 公里", q:HOTEL_Q, key:true, x:118, y:232 },
+      { t:"13:20", name:"Pizza 4P's 滨城店", sub:"午餐 · 步行 115 米", q:"Pizza 4P's Ben Thanh", book:"圣诞夜需订位", x:188, y:250 },
+      { t:"14:35", name:"回酒店办入住", sub:"步行 115 米", q:HOTEL_Q, mapSkip:true },
+      { t:"15:15", name:"Nhâm Coffee", sub:"Grab 5.3 公里 约 13 分钟", q:"Nham Coffee Ho Chi Minh City", x:262, y:150 },
+      { t:"16:10", name:"新定教堂", sub:"Grab 2.6 公里 · 开放 7:30–11:30 / 14:30–18:30", q:"Tan Dinh Church", key:true, warn:"圣诞节当天有弥撒，参观可能受限", x:176, y:118 },
+      { t:"16:50", name:"Pho Viet Nam 石锅河粉", sub:"步行 414 米", q:"Pho Viet Nam Ho Chi Minh City", x:110, y:132 },
+      { t:"17:45", name:"地标 81 大厦", sub:"Grab 5.0 公里 · 观景台需现场购票", q:"Landmark 81", key:true, x:300, y:262 },
+      { t:"19:00", name:"L'Entrecote", sub:"晚餐 · Grab 5.4 公里", q:"L'Entrecote Saigon", book:"圣诞夜需订位", key:true, x:250, y:372 },
+      { t:"20:45", name:"回酒店", sub:"", q:HOTEL_Q, mapSkip:true }
+    ]
+  },
+  {
+    date: "2026-12-26", label: "12.26", dow: "周六", hex: "#2F8F80",
+    title: "第一郡步行日",
+    vb: "0 0 360 440",
+    stops: [
+      { t:"08:45", name:"咖啡公寓", sub:"42 Nguyễn Huệ · 7am–10pm · 酒店 Grab 1.6 公里", q:"The Cafe Apartment 42 Nguyen Hue", key:true, x:250, y:70 },
+      { t:"09:50", name:"胡志明市大剧院", sub:"步行 389 米 · 看外观", q:"Saigon Opera House", x:288, y:112 },
+      { t:"10:30", name:"西贡中央邮局", sub:"步行 560 米 · 可寄明信片回国", q:"Saigon Central Post Office", key:true, x:250, y:158 },
+      { t:"11:15", name:"西贡圣母大教堂（红教堂）", sub:"步行 100 米内", q:"Notre Dame Cathedral of Saigon", warn:"长期维修中，只能看外观", x:208, y:168 },
+      { t:"11:45", name:"滨城市场", sub:"6am–9pm · 午餐在这里解决", q:"Ben Thanh Market", key:true, x:150, y:218 },
+      { t:"13:00", name:"L'Espoir Studios", sub:"步行 783 米", q:"L'Espoir Studios Ho Chi Minh City", x:215, y:252 },
+      { t:"13:45", name:"LIBÉ 阮鹰店", sub:"步行 100 米内", q:"LIBE Nguyen Hue Ho Chi Minh City", x:252, y:272 },
+      { t:"14:20", name:"LÀMIN APPAREL", sub:"步行 100 米内", q:"Lamin Apparel Ho Chi Minh City", x:288, y:292 },
+      { t:"14:55", name:"Secodee", sub:"步行 100 米内", q:"Secodee Ho Chi Minh City", x:250, y:322 },
+      { t:"15:30", name:"Lane JT", sub:"步行 109 米", q:"Lane JT Ho Chi Minh City", x:210, y:342 },
+      { t:"16:05", name:"TinFour", sub:"步行 100 米内", q:"TinFour Ho Chi Minh City", x:170, y:362 },
+      { t:"16:45", name:"范五老街", sub:"步行 577 米 · 傍晚开始热闹", q:"Bui Vien Walking Street", key:true, x:108, y:402 },
+      { t:"19:00", name:"晚餐（未安排）", sub:"建议在范五老街一带解决", note:true }
+    ]
+  },
+  {
+    date: "2026-12-27", label: "12.27", dow: "周日", hex: "#6A5ACD",
+    title: "咖啡与购物 · 最满的一天",
+    vb: "0 0 360 500",
+    stops: [
+      { t:"08:00", name:"酒店早餐", sub:"", q:HOTEL_Q, key:true, x:180, y:58 },
+      { t:"09:00", name:"ThiBa 咖啡吧", sub:"Grab 1.6 公里", q:"ThiBa Coffee Ho Chi Minh City", x:242, y:92 },
+      { t:"09:50", name:"Linh Coffee", sub:"步行 326 米", q:"Linh Coffee Ho Chi Minh City", x:284, y:118 },
+      { t:"10:40", name:"黄女士法棍（Madam Win）", sub:"6am–10pm · 步行 559 米", q:"Banh Mi Ba Huynh Madam Win", plain:"与下一家二选一", x:242, y:148 },
+      { t:"11:20", name:"黄华面包店（黎氏仍）", sub:"6am–10pm · 步行 870 米", q:"Banh Mi Huynh Hoa", plain:"与上一家二选一", x:200, y:168 },
+      { t:"12:00", name:"Dabao Concept – Có Đó", sub:"Grab 2.3 公里", q:"Dabao Concept Co Do Ho Chi Minh City", x:150, y:198 },
+      { t:"12:50", name:"Tyribee", sub:"Grab 1.6 公里", q:"Tyribee Ho Chi Minh City", x:108, y:228 },
+      { t:"13:25", name:"GOLA Designs", sub:"步行 221 米", q:"GOLA Designs Ho Chi Minh City", x:150, y:254 },
+      { t:"14:00", name:"Trần Quang Diệu", sub:"Grab 2.4 公里", q:"Tran Quang Dieu Ho Chi Minh City", x:192, y:280 },
+      { t:"14:40", name:"蟹肉汤粉 87", sub:"Grab 2.6 公里", q:"Bun Rieu Cua 87 Ho Chi Minh City", x:232, y:306 },
+      { t:"15:30", name:"Rubies", sub:"Grab 2.6 公里", q:"Rubies Ho Chi Minh City", x:272, y:332 },
+      { t:"16:05", name:"The New Playground", sub:"步行 100 米内", q:"The New Playground Ho Chi Minh City", x:302, y:358 },
+      { t:"16:50", name:"Vincom Center 同起", sub:"步行 897 米", q:"Vincom Center Dong Khoi", key:true, x:262, y:392 },
+      { t:"17:45", name:"安南西贡", sub:"晚餐 · 5pm–11pm · 步行 782 米", q:"An Nam Saigon", book:"需订位", key:true, x:208, y:418 },
+      { t:"19:20", name:"42 Tôn Thất Thiệp 女装街", sub:"步行 592 米 · 多数店 10 点后营业", q:"42 Ton That Thiep Ho Chi Minh City", x:158, y:440 },
+      { t:"20:30", name:"回酒店", sub:"22:00 前睡，次日 05:00 起", q:HOTEL_Q, mapSkip:true }
+    ]
+  },
+  {
+    date: "2026-12-28", label: "12.28", dow: "周一", hex: "#7A7F88",
+    title: "返程",
+    vb: null,
+    stops: [
+      { t:"05:00", name:"起床", sub:"", note:true },
+      { t:"05:30", name:"退房出发", sub:"Grab 7.2 公里 约 19 分钟 · 前一晚跟前台说一声早退", q:HOTEL_Q },
+      { t:"05:50", name:"新山一机场 T2", sub:"值机柜台约 05:35 开", q:"Tan Son Nhat International Airport" },
+      { t:"08:35", name:"AK521 起飞", sub:"飞往吉隆坡 · 飞行 2 小时", q:"Tan Son Nhat International Airport", tag:"flight" },
+      { t:"11:35", name:"吉隆坡 KUL T2 落地", sub:"", tz:"+08:00", q:"Kuala Lumpur International Airport Terminal 2", tag:"flight" }
+    ]
+  }
+];
+
+const BOOKINGS = [
+  {
+    kind:"机票 · 去程", badge:"已出票",
+    rows:[
+      ["航班","AK528 · AirAsia · 3 人"],
+      ["日期","2026 年 12 月 25 日（周五）"],
+      ["起飞","吉隆坡 KUL 第二航站楼 · 08:55（UTC+8）"],
+      ["到达","胡志明市 SGN 第二航站楼 · 10:05（UTC+7）"],
+      ["时长","2 小时 10 分 · 含 1 小时时差"]
+    ]
+  },
+  {
+    kind:"机票 · 回程", badge:"已出票",
+    rows:[
+      ["航班","AK521 · AirAsia · 3 人"],
+      ["日期","2026 年 12 月 28 日（周一）"],
+      ["起飞","胡志明市 SGN 第二航站楼 · 08:35（UTC+7）"],
+      ["到达","吉隆坡 KUL 第二航站楼 · 11:35（UTC+8）"],
+      ["时长","2 小时 · 含 1 小时时差"]
+    ]
+  },
+  {
+    kind:"酒店", badge:"已付清",
+    rows:[
+      ["名称","A&EM Saigon Hotel（Khách sạn A&EM Sài Gòn）"],
+      ["地址","41 Thủ Khoa Huân, Bến Thành, Quận 1, TP. Hồ Chí Minh"],
+      ["电话","订单未提供，建议存到手机"],
+      ["入住","12 月 25 日（周五）· 14:00 之后"],
+      ["退房","12 月 28 日（周一）· 12:00 之前"],
+      ["房型","2 间房 · 3 人 · 共 3 晚"]
+    ]
+  },
+  {
+    kind:"市内交通", badge:"无预约",
+    rows:[
+      ["方式","全程 Grab 叫车"],
+      ["机场往返","新山一 T2 ↔ 第一郡，约 20–30 分钟"],
+      ["备注","无需提前预订，落地后装好 App 即可"]
+    ]
+  },
+  {
+    kind:"门票 / 预约", badge:"无预约",
+    rows:[
+      ["状态","目前没有任何已出票的门票或预约"],
+      ["现场购票","地标 81 观景台、滨城市场无需门票"],
+      ["需订位","Pizza 4P's、L'Entrecote、安南西贡 三家餐厅"]
+    ]
+  }
+];
+
+const TODO = [
+  ["订 12/25 圣诞夜 Pizza 4P's 滨城店的位子","这家最难订，优先处理"],
+  ["订 12/25 圣诞夜 L'Entrecote 的位子",""],
+  ["订 12/27 安南西贡的位子","营业 17:00–23:00"],
+  ["确认 12/25 新定教堂圣诞弥撒时段","弥撒期间游客参观可能受限"],
+  ["决定 12/27 黄女士法棍 / 黄华面包店 选哪家","页面两家都保留着"],
+  ["确认地标 81 观景台票价与现场购票流程",""],
+  ["手机装好 Grab，绑定支付方式",""],
+  ["换一些越南盾现金","市场和小摊多用现金"],
+  ["买旅行保险",""],
+  ["12/27 晚跟前台说 12/28 05:30 早退",""],
+  ["把酒店地址截图存到手机","给 Grab 司机看最省事"],
+  ["准备电源转换头","马来西亚 G 型插头插不进越南插座"]
+];
+
+const TIPS = [
+  ["时区","胡志明市 UTC+7，比吉隆坡慢 1 小时。本页所有时间都是胡志明时间，只有两段航班分别标注了起飞地的时区。"],
+  ["天气","12 月底是旱季，白天约 30–33°C，晚上 22–24°C，很少下雨。防晒和补水要跟上。"],
+  ["货币","越南盾（VND）。市场、小摊、部分咖啡店只收现金；餐厅和商场可刷卡。"],
+  ["过马路","摩托车流量大，保持匀速慢慢走，不要突然停下或后退，车会绕开你。"],
+  ["插座","越南 220V，A / C / F 型插座。马来西亚的 G 型三脚插头插不进去，需要转换头。"],
+  ["红教堂","西贡圣母大教堂长期维修中，只能看外观，不能入内。"],
+  ["新定教堂","12/25 圣诞节当天有弥撒，游客参观可能受限，到了先问门口。"],
+  ["滨城市场","市场本体傍晚收摊，晚上开的是外围夜市摊，别指望晚上还能进市场逛。"],
+  ["12/28 早班机","05:30 从酒店出发，05:50 到 T2，值机柜台约 05:35 开。前一晚务必早睡。"],
+  ["12/27 强度","这天 16 个点、约 15 公里车程，是四天里最满的一天，而且当晚要早睡。"],
+  ["咖啡公寓","42 Nguyễn Huệ 这栋楼对游客上楼有过管控，部分楼层需消费才能进，到了先看一楼指引。"]
+];
+
+const TZ_HCM = "Asia/Ho_Chi_Minh";
+const pad = n => String(n).padStart(2, "0");
+
+function dtOf(day, stop){
+  return new Date(day.date + "T" + stop.t + ":00" + (stop.tz || "+07:00"));
+}
+
+function fmtIn(date, tz){
+  try{
+    return new Intl.DateTimeFormat("zh-CN", {
+      timeZone: tz, month:"2-digit", day:"2-digit",
+      hour:"2-digit", minute:"2-digit", hour12:false
+    }).format(date).replace(/\//g, ".");
+  }catch(e){ return ""; }
+}
+
+function mapsNav(q){
+  return "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(q) + "&travelmode=driving";
+}
+
+function mapsDay(stops){
+  const pts = stops.filter(s => s.q);
+  if(!pts.length) return [];
+  const build = arr => {
+    const o = arr[0].q, d = arr[arr.length-1].q;
+    const w = arr.slice(1,-1).map(p => encodeURIComponent(p.q)).join("|");
+    let u = "https://www.google.com/maps/dir/?api=1&origin=" + encodeURIComponent(o) +
+            "&destination=" + encodeURIComponent(d) + "&travelmode=driving";
+    if(w) u += "&waypoints=" + w;
+    return u;
+  };
+  if(pts.length <= 11) return [{ label:"一键打开全天多点导航", url: build(pts) }];
+  const out = [];
+  for(let i=0; i<pts.length-1; i+=10){
+    const chunk = pts.slice(i, i+11);
+    out.push({
+      label: "第 " + (out.length+1) + " 段导航 · " + chunk[0].name + " → " + chunk[chunk.length-1].name,
+      url: build(chunk)
+    });
+    if(i+11 >= pts.length) break;
+  }
+  return out;
+}
+
+function wobbly(pts, seed){
+  if(pts.length < 2) return "";
+  let d = "M" + pts[0].x + "," + pts[0].y;
+  for(let i=1; i<pts.length; i++){
+    const a = pts[i-1], b = pts[i];
+    const dx = b.x-a.x, dy = b.y-a.y;
+    const len = Math.hypot(dx,dy) || 1;
+    const j = (((i*37 + seed*17) % 9) - 4) * 0.85;
+    const nx = -dy/len * j, ny = dx/len * j;
+    const mx = (a.x+b.x)/2 + nx, my = (a.y+b.y)/2 + ny;
+    d += " Q" + mx.toFixed(1) + "," + my.toFixed(1) + " " + b.x + "," + b.y;
+  }
+  return d;
+}
+
+function renderDayMap(el, day, idx){
+  const pts = day.stops.filter(s => s.x != null);
+  if(!pts.length){ el.innerHTML = ""; return; }
+  const W = 360;
+  let s = '<svg class="handmap" viewBox="' + day.vb + '" role="img" aria-label="' + day.label + ' 路线示意图">';
+  s += '<g opacity="0.35" stroke="currentColor" stroke-width="0.5">';
+  for(let y=40; y<520; y+=40){
+    s += '<line x1="0" y1="'+y+'" x2="360" y2="'+y+'" stroke-dasharray="2 8" opacity="0.25"/>';
+  }
+  s += '</g>';
+  s += '<path d="' + wobbly(pts, idx+1) + '" fill="none" stroke="' + day.hex +
+       '" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>';
+  day.stops.forEach((st, i) => {
+    if(st.x == null) return;
+    const anchor = st.x > W*0.62 ? "end" : "start";
+    const dx = anchor === "end" ? -11 : 11;
+    s += '<circle cx="'+st.x+'" cy="'+st.y+'" r="10" fill="'+day.hex+'" opacity="0.13"/>';
+    s += '<circle cx="'+st.x+'" cy="'+st.y+'" r="3.6" fill="'+day.hex+'"/>';
+    if(st.key){
+      s += '<text class="lbl-key" x="'+(st.x+dx)+'" y="'+(st.y+4)+'" text-anchor="'+anchor+'">'+st.name+'</text>';
+    }else{
+      s += '<text x="'+(st.x+dx)+'" y="'+(st.y+4)+'" text-anchor="'+anchor+'" opacity="0.75">'+(i+1)+'</text>';
+    }
+  });
+  s += '</svg>';
+  el.innerHTML = s;
+}
+
+function renderOverview(el){
+  const N = {
+    airport:{x:52,y:48,l:"机场"},
+    gv:{x:120,y:26,l:"迷鹅邑"},
+    hotel:{x:176,y:178,l:"A&EM 酒店",bed:true},
+    church:{x:232,y:104,l:"新定教堂"},
+    l81:{x:312,y:150,l:"地标 81"},
+    ent:{x:286,y:236,l:"L'Entrecote"},
+    cafe:{x:250,y:132,l:"咖啡公寓"},
+    post:{x:272,y:96,l:"邮局"},
+    ben:{x:146,y:214,l:"滨城市场"},
+    bui:{x:86,y:268,l:"范五老街"},
+    thiba:{x:250,y:196,l:"ThiBa"},
+    crab:{x:300,y:250,l:"蟹肉汤粉"},
+    vin:{x:262,y:288,l:"Vincom"},
+    annam:{x:196,y:300,l:"安南西贡"}
+  };
+  const routes = [
+    { c:"#D9663D", p:["airport","gv","hotel","church","l81","ent"] },
+    { c:"#2F8F80", p:["hotel","cafe","post","ben","bui"] },
+    { c:"#6A5ACD", p:["hotel","thiba","crab","vin","annam","hotel"] }
+  ];
+  let s = '<svg class="handmap" viewBox="0 0 360 340" role="img" aria-label="四天行程总览示意图">';
+  s += '<g opacity="0.3" stroke="currentColor" stroke-width="0.5">';
+  for(let y=40; y<340; y+=40) s += '<line x1="0" y1="'+y+'" x2="360" y2="'+y+'" stroke-dasharray="2 9" opacity="0.22"/>';
+  for(let x=40; x<360; x+=40) s += '<line x1="'+x+'" y1="0" x2="'+x+'" y2="340" stroke-dasharray="2 9" opacity="0.16"/>';
+  s += '</g>';
+  routes.forEach((r, i) => {
+    const pts = r.p.map(k => N[k]);
+    s += '<path d="' + wobbly(pts, i+3) + '" fill="none" stroke="' + r.c +
+         '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>';
+  });
+  Object.keys(N).forEach(k => {
+    const n = N[k];
+    if(n.bed){
+      s += '<g transform="translate('+n.x+','+n.y+')" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">';
+      s += '<rect x="-10" y="-6" width="20" height="10" rx="2.5"/>';
+      s += '<path d="M-10 4 v5 M10 4 v5"/>';
+      s += '</g>';
+      s += '<text class="lbl-key" x="'+n.x+'" y="'+(n.y+22)+'" text-anchor="middle">'+n.l+'</text>';
+    }else{
+      s += '<circle cx="'+n.x+'" cy="'+n.y+'" r="3.4" fill="currentColor" opacity="0.55"/>';
+      const anchor = n.x > 250 ? "end" : "start";
+      const dx = anchor === "end" ? -9 : 9;
+      s += '<text x="'+(n.x+dx)+'" y="'+(n.y+3.5)+'" text-anchor="'+anchor+'">'+n.l+'</text>';
+    }
+  });
+  s += '</svg>';
+  el.innerHTML = s;
+}
+
+function renderBookings(){
+  const el = document.getElementById("bookings");
+  el.innerHTML = BOOKINGS.map(b => {
+    const rows = b.rows.map(r =>
+      '<div class="bk-row"><div class="bk-k">'+r[0]+'</div><div class="bk-v">'+r[1]+'</div></div>'
+    ).join("");
+    return '<div class="bk"><div class="bk-top"><span class="bk-kind">'+b.kind+
+           '</span><span class="bk-badge">'+b.badge+'</span></div>'+rows+'</div>';
+  }).join("");
+}
+
+function renderDays(){
+  const el = document.getElementById("days");
+  el.innerHTML = DAYS.map((d, di) => {
+    const rows = d.stops.map((st, i) => {
+      const tzBadge = st.tz ? '<span class="tz">UTC' + st.tz.replace(":00","") + '</span>' : "";
+      const name = st.q
+        ? '<a class="st-name" href="' + mapsNav(st.q) + '" target="_blank" rel="noopener">' + st.name + ' <span class="pin">↗</span></a>'
+        : '<span class="st-name">' + st.name + '</span>';
+      const tags = [];
+      if(st.book) tags.push('<span class="tag book">'+st.book+'</span>');
+      if(st.warn) tags.push('<span class="tag warn">'+st.warn+'</span>');
+      if(st.plain) tags.push('<span class="tag plain">'+st.plain+'</span>');
+      if(st.tag === "flight") tags.push('<span class="tag plain">航班</span>');
+      return '<li class="stop' + (st.note ? ' note' : '') + '">' +
+             '<div class="st-time">' + st.t + tzBadge + '</div>' +
+             '<div class="st-body">' + name +
+             (st.sub ? '<div class="st-sub">' + st.sub + '</div>' : '') +
+             (tags.length ? '<div class="tags">' + tags.join("") + '</div>' : '') +
+             '</div></li>';
+    }).join("");
+
+    let mapBlock = "";
+    if(d.vb){
+      mapBlock = '<details class="day-map"><summary>展开当日路线图</summary>' +
+                 '<div class="mapcard"><div class="mapbox" id="dmap'+di+'"></div></div>' +
+                 '<div class="navlinks" id="dnav'+di+'"></div></details>';
+    }
+
+    return '<section class="day" style="--dc:'+d.hex+'">' +
+           '<div class="day-head">' +
+             '<div class="day-date">'+d.label+'</div>' +
+             '<div class="day-title">'+d.dow+' · '+d.title+'</div>' +
+             '<div class="day-meta">'+d.stops.length+' 站</div>' +
+           '</div>' + mapBlock +
+           '<ol class="stops">'+rows+'</ol></section>';
+  }).join("");
+
+  DAYS.forEach((d, di) => {
+    if(!d.vb) return;
+    renderDayMap(document.getElementById("dmap"+di), d, di);
+    const links = mapsDay(d.stops);
+    document.getElementById("dnav"+di).innerHTML = links.map(l =>
+      '<a class="btn" href="'+l.url+'" target="_blank" rel="noopener">'+l.label+'</a>'
+    ).join("");
+  });
+}
+
+function renderTodo(){
+  document.getElementById("todo").innerHTML = TODO.map(t =>
+    '<li>'+t[0]+(t[1] ? '<small>'+t[1]+'</small>' : '')+'</li>'
+  ).join("");
+}
+
+function renderTips(){
+  document.getElementById("tips").innerHTML = TIPS.map(t =>
+    '<dt>'+t[0]+'</dt><dd>'+t[1]+'</dd>'
+  ).join("");
+}
+
+const EVENTS = [];
+DAYS.forEach(d => d.stops.forEach(s => {
+  if(s.note) return;
+  EVENTS.push({ when: dtOf(d, s), name: s.name, sub: s.sub || "", tz: s.tz || "+07:00" });
+}));
+EVENTS.sort((a,b) => a.when - b.when);
+
+let currentEvent = null;
+
+function tick(){
+  const now = new Date();
+  let next = EVENTS.find(e => e.when > now);
+
+  const tEl = document.getElementById("nowTitle");
+  const sEl = document.getElementById("nowSub");
+  const zEl = document.getElementById("nowTz");
+
+  if(!next){
+    tEl.textContent = "行程已结束";
+    sEl.textContent = "愿这四天值得。";
+    zEl.textContent = "";
+    ["cdD","cdH","cdM","cdS"].forEach(id => document.getElementById(id).textContent = "0");
+    return;
+  }
+
+  if(currentEvent !== next){
+    currentEvent = next;
+    tEl.textContent = next.name;
+    sEl.textContent = next.sub || "";
+    const localTz = Intl.DateTimeFormat().resolvedOptions().timeZone || "本地";
+    zEl.innerHTML =
+      "胡志明市 " + fmtIn(next.when, TZ_HCM) + "（UTC+7）" +
+      "<br>你的本地时间 " + fmtIn(next.when, localTz) + "（" + localTz + "）";
+  }
+
+  let diff = Math.max(0, next.when - now);
+  const d = Math.floor(diff / 86400000); diff -= d * 86400000;
+  const h = Math.floor(diff / 3600000);  diff -= h * 3600000;
+  const m = Math.floor(diff / 60000);    diff -= m * 60000;
+  const s = Math.floor(diff / 1000);
+
+  document.getElementById("cdD").textContent = d;
+  document.getElementById("cdH").textContent = pad(h);
+  document.getElementById("cdM").textContent = pad(m);
+  document.getElementById("cdS").textContent = pad(s);
+}
+
+function applyTheme(){
+  const h = new Date().getHours();
+  const dark = h < 6 || h >= 18;
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if(meta) meta.setAttribute("content", dark ? "#111318" : "#FBF7EF");
+}
+
+applyTheme();
+renderOverview(document.getElementById("overviewMap"));
+renderBookings();
+renderDays();
+renderTodo();
+renderTips();
+tick();
+setInterval(tick, 1000);
+setInterval(applyTheme, 60000);
+</script>
+</body>
+</html>
