@@ -1,8 +1,17 @@
 {
-  // Cloudflare Workers 静态站点配置
+  // Cloudflare Workers 配置：静态页面 + 行程读写接口
   "name": "hcmc-trip",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-16",
   "assets": {
-    "directory": "./public"
-  }
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "TRIP",
+      "id": "001057bdf90948b0b2562cd57a4e5b1b"
+    }
+  ]
 }
