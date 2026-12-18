@@ -821,4 +821,74 @@ async function init(){
 init();
 </script>
 </body>
+  <style>
+ul.todo li{display:flex;gap:12px;align-items:flex-start;padding:13px 16px;border-bottom:1px solid var(--line2);font-size:14.5px;line-height:1.5;cursor:pointer}
+ul.todo li:last-child{border-bottom:none}
+ul.todo li::before{display:none}
+.chk{width:22px;height:22px;flex:0 0 22px;border-radius:6px;border:1.5px solid var(--ink3);background:transparent;color:transparent;font-size:13px;line-height:1;display:flex;align-items:center;justify-content:center;margin-top:2px;padding:0;font-family:inherit;cursor:pointer}
+ul.todo li.done .chk{background:var(--d2);border-color:var(--d2);color:#fff}
+ul.todo li.done .tx{opacity:.45;text-decoration:line-through}
+.tx{flex:1;min-width:0}
+.tx small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}
+</style>
+<script>
+(function(){
+  var DONE = [];
+  var origRenderTodo = window.renderTodo;
+
+  function bindTodo(){
+    var el = document.getElementById("todoWrap");
+    if(!el) return;
+    el.querySelectorAll("li[data-i]").forEach(function(li){
+      li.addEventListener("click", function(){
+        var i = +li.dataset.i;
+        DONE[i] = !DONE[i];
+        paint();
+        save();
+      });
+    });
+  }
+
+  function paint(){
+    var el = document.getElementById("todoWrap");
+    if(!el) return;
+    var list = (typeof STATE !== "undefined" && STATE.todo) ? STATE.todo : [];
+    el.innerHTML = '<ul class="todo">' + list.map(function(t, i){
+      var d = !!DONE[i];
+      return '<li class="' + (d ? 'done' : '') + '" data-i="' + i + '">' +
+        '<button class="chk" type="button" aria-label="切换">' + (d ? '✓' : '') + '</button>' +
+        '<div class="tx">' + esc(t[0]) + (t[1] ? '<small>' + esc(t[1]) + '</small>' : '') + '</div>' +
+      '</li>';
+    }).join("") + '</ul>';
+    bindTodo();
+    var note = document.getElementById("todoNote");
+    if(note) note.textContent = "点一下打勾，三个人看到的是同一份。";
+  }
+
+  var saving = false;
+  function save(){
+    if(saving) return;
+    saving = true;
+    fetch("/api/todo", {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ done: DONE })
+    }).catch(function(){}).then(function(){ saving = false; });
+  }
+
+  window.renderTodo = function(){
+    if(typeof editing !== "undefined" && editing){ origRenderTodo(); return; }
+    paint();
+  };
+
+  fetch("/api/todo", { cache: "no-store" })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(j){
+      if(j && j.data && Array.isArray(j.data.done)) DONE = j.data.done.slice();
+      paint();
+    })
+    .catch(function(){ paint(); });
+})();
+</script>
+
 </html>
