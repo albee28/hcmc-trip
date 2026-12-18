@@ -1,4 +1,5 @@
 const KEY = "itinerary";
+const TODO_KEY = "todo-state";
 
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), {
@@ -62,6 +63,38 @@ export default {
       return json({ ok: false, error: "method not allowed" }, 405);
     }
 
+    if (url.pathname === "/api/todo") {
+      if (request.method === "GET") {
+        const raw = await env.TRIP.get(TODO_KEY);
+        if (!raw) return json({ ok: true, data: { done: [] } });
+        try {
+          return json({ ok: true, data: JSON.parse(raw) });
+        } catch {
+          return json({ ok: true, data: { done: [] } });
+        }
+      }
+
+      if (request.method === "PUT") {
+        let body;
+        try {
+          body = await request.json();
+        } catch {
+          return json({ ok: false, error: "invalid json" }, 400);
+        }
+        if (!body || !Array.isArray(body.done)) {
+          return json({ ok: false, error: "invalid payload" }, 400);
+        }
+        if (body.done.length > 500) {
+          return json({ ok: false, error: "too many items" }, 413);
+        }
+        await env.TRIP.put(TODO_KEY, JSON.stringify({ done: body.done.map(Boolean) }));
+        return json({ ok: true });
+      }
+
+      return json({ ok: false, error: "method not allowed" }, 405);
+    }
+
     return env.ASSETS.fetch(request);
   }
 };
+
