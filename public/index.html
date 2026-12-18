@@ -38,10 +38,7 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:.01em}
 
 .hero{padding:36px 4px 22px;position:relative}
 .hero-kicker{font-size:12px;letter-spacing:.16em;color:var(--ink3);text-transform:uppercase}
-.hero h1{
-  font-family:Georgia,"Songti SC","Times New Roman",serif;
-  font-size:40px;line-height:1.1;margin:8px 0 6px;letter-spacing:.02em;
-}
+.hero h1{font-family:Georgia,"Songti SC","Times New Roman",serif;font-size:40px;line-height:1.1;margin:8px 0 6px;letter-spacing:.02em}
 .hero-sub{font-size:14px;color:var(--ink2)}
 .hero-rule{height:2px;margin-top:18px;background:var(--line);border-radius:2px;position:relative;overflow:hidden}
 .hero-rule::after{content:"";position:absolute;left:0;top:0;height:100%;width:34%;background:var(--d1);border-radius:2px}
@@ -52,25 +49,14 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:.01em}
 .sec-title{font-size:19px;font-weight:600}
 .sec-note{font-size:12.5px;color:var(--ink3);margin-top:-6px;margin-bottom:12px}
 
-.now{
-  background:var(--card);border:1px solid var(--line);border-radius:20px;
-  padding:20px 18px 18px;box-shadow:var(--shadow);position:relative;overflow:hidden;
-}
-.now::before{
-  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--d1);
-}
+.now{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 18px 18px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.now::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--d1)}
 .now-label{font-size:11.5px;letter-spacing:.18em;color:var(--ink3);text-transform:uppercase}
 .now-title{font-size:20px;font-weight:600;margin-top:8px;line-height:1.35}
 .now-sub{font-size:13.5px;color:var(--ink2);margin-top:4px}
 .cd{display:flex;gap:8px;margin-top:16px}
-.cd-u{
-  flex:1;background:var(--bg2);border-radius:12px;padding:10px 4px 8px;text-align:center;
-  border:1px solid var(--line2);
-}
-.cd-u b{
-  display:block;font-family:Georgia,"Times New Roman",serif;font-size:26px;line-height:1;
-  font-variant-numeric:tabular-nums;font-weight:600;letter-spacing:.02em;
-}
+.cd-u{flex:1;background:var(--bg2);border-radius:12px;padding:10px 4px 8px;text-align:center;border:1px solid var(--line2)}
+.cd-u b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:26px;line-height:1;font-variant-numeric:tabular-nums;font-weight:600;letter-spacing:.02em}
 .cd-u em{display:block;font-style:normal;font-size:10.5px;color:var(--ink3);margin-top:5px;letter-spacing:.08em}
 .now-tz{font-size:12px;color:var(--ink3);margin-top:12px;line-height:1.7;border-top:1px dashed var(--line);padding-top:10px}
 
@@ -90,43 +76,27 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:.01em}
 .bk-row:first-of-type{border-top:none}
 .bk-k{color:var(--ink3);min-width:64px;flex:0 0 64px;font-size:13px}
 .bk-v{flex:1;color:var(--ink)}
-.bk-v small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}
 
 .day{margin-bottom:26px}
-.day-head{
-  display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;
-  background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);
-  border-left:4px solid var(--dc);
-}
+.day-head{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-left:4px solid var(--dc)}
 .day-date{font-family:Georgia,serif;font-size:15px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
 .day-title{font-size:14px;color:var(--ink2);flex:1}
 .day-meta{font-size:11.5px;color:var(--ink3);white-space:nowrap}
 
 details.day-map{margin:8px 0 4px}
-details.day-map summary{
-  list-style:none;cursor:pointer;font-size:13px;color:var(--ink2);
-  padding:10px 14px;border-radius:12px;background:var(--bg2);border:1px solid var(--line2);
-  display:flex;align-items:center;gap:8px;
-}
+details.day-map summary{list-style:none;cursor:pointer;font-size:13px;color:var(--ink2);padding:10px 14px;border-radius:12px;background:var(--bg2);border:1px solid var(--line2);display:flex;align-items:center;gap:8px}
 details.day-map summary::-webkit-details-marker{display:none}
 details.day-map summary::before{content:"▸";color:var(--dc);font-size:12px;transition:transform .2s}
 details.day-map[open] summary::before{transform:rotate(90deg)}
 details.day-map[open] summary{margin-bottom:8px}
 .navlinks{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-.btn{
-  display:block;text-align:center;padding:12px 14px;border-radius:12px;
-  background:var(--dc);color:#fff;font-size:14px;font-weight:600;
-  border:none;box-shadow:0 2px 8px rgba(0,0,0,.12);
-}
+.btn{display:block;text-align:center;padding:12px 14px;border-radius:12px;background:var(--dc);color:#fff;font-size:14px;font-weight:600;border:none;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 html[data-theme="dark"] .btn{color:#12141A}
 
 ol.stops{list-style:none;margin:6px 0 0;padding:0}
 li.stop{display:flex;gap:14px;padding:12px 4px;border-bottom:1px solid var(--line2)}
 li.stop:last-child{border-bottom:none}
-.st-time{
-  flex:0 0 52px;font-family:Georgia,serif;font-size:14px;font-variant-numeric:tabular-nums;
-  color:var(--ink2);padding-top:1px;letter-spacing:.02em;
-}
+.st-time{flex:0 0 52px;font-family:Georgia,serif;font-size:14px;font-variant-numeric:tabular-nums;color:var(--ink2);padding-top:1px;letter-spacing:.02em}
 .st-time .tz{display:block;font-size:9.5px;color:var(--ink3);letter-spacing:.04em;font-family:-apple-system,sans-serif}
 .st-body{flex:1;min-width:0}
 .st-name{font-size:15px;font-weight:500;display:inline-flex;align-items:center;gap:5px;line-height:1.4}
@@ -142,10 +112,7 @@ li.stop.note .st-name{font-weight:400;color:var(--ink2)}
 ul.todo{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
 ul.todo li{padding:13px 16px 13px 40px;border-bottom:1px solid var(--line2);font-size:14.5px;position:relative;line-height:1.5}
 ul.todo li:last-child{border-bottom:none}
-ul.todo li::before{
-  content:"";position:absolute;left:16px;top:19px;width:9px;height:9px;border-radius:50%;
-  border:1.5px solid var(--ink3);opacity:.55;
-}
+ul.todo li::before{content:"";position:absolute;left:16px;top:19px;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink3);opacity:.55}
 ul.todo li small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}
 
 .tips{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 18px;box-shadow:var(--shadow)}
@@ -156,6 +123,26 @@ ul.todo li small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}
 
 footer{margin-top:44px;text-align:center;font-size:12px;color:var(--ink3);letter-spacing:.06em}
 footer .dot{opacity:.4;margin:0 8px}
+.edit-link{display:inline-block;margin-top:16px;font-size:12.5px;color:var(--ink3);border-bottom:1px dashed var(--ink3);padding-bottom:1px}
+
+.ed-bar{position:sticky;top:0;z-index:30;display:flex;gap:8px;padding:10px 0;background:var(--bg);border-bottom:1px solid var(--line);margin-bottom:16px}
+.ed-bar button{flex:1;padding:11px 8px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:600;color:var(--ink);font-family:inherit}
+.ed-bar button.primary{background:var(--d1);color:#fff;border-color:transparent}
+.ed-bar button.danger{color:var(--warn);flex:0 0 auto;padding:11px 14px}
+.ed-day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px;box-shadow:var(--shadow)}
+.ed-day-head{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.ed-day-head .dt{font-family:Georgia,serif;font-size:14px;font-weight:600;white-space:nowrap;color:var(--ink2)}
+.ed-row{display:flex;gap:8px;align-items:flex-start;padding:9px 0;border-top:1px dashed var(--line2)}
+.ed-time{width:66px;flex:0 0 66px}
+.ed-fields{flex:1;display:flex;flex-direction:column;gap:6px;min-width:0}
+.ed-acts{display:flex;flex-direction:column;gap:4px}
+.ed-acts button{width:32px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink2);font-size:13px;padding:0;font-family:inherit}
+input,textarea{width:100%;font-size:16px;font-family:inherit;padding:9px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);-webkit-appearance:none}
+input:focus,textarea:focus{outline:2px solid var(--d1);outline-offset:-1px}
+.ed-add{margin-top:10px;width:100%;padding:11px;border-radius:10px;border:1px dashed var(--line);background:transparent;color:var(--ink2);font-size:13.5px;font-family:inherit}
+.ed-hint{font-size:12px;color:var(--ink3);margin:4px 0 10px;line-height:1.6}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:11px 20px;border-radius:24px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
 </style>
 </head>
 <body>
@@ -204,14 +191,14 @@ footer .dot{opacity:.4;margin:0 8px}
 
   <section class="sec">
     <div class="sec-head"><span class="sec-num">04</span><span class="sec-title">逐日行程</span></div>
-    <div class="sec-note">所有时间均为胡志明市时间（UTC+7），比吉隆坡慢 1 小时。点地点名可唤起 Google 地图导航。</div>
+    <div class="sec-note" id="dayNote">所有时间均为胡志明市时间（UTC+7），比吉隆坡慢 1 小时。点地点名可唤起 Google 地图导航。</div>
     <div id="days"></div>
   </section>
 
   <section class="sec">
     <div class="sec-head"><span class="sec-num">05</span><span class="sec-title">待办</span></div>
-    <div class="sec-note">纯清单，不做勾选——多人打开看到的状态不会同步。</div>
-    <ul class="todo" id="todo"></ul>
+    <div class="sec-note" id="todoNote">纯清单，不做勾选——多人打开看到的状态不会同步。</div>
+    <div id="todoWrap"></div>
   </section>
 
   <section class="sec">
@@ -219,17 +206,23 @@ footer .dot{opacity:.4;margin:0 8px}
     <div class="tips"><dl id="tips"></dl></div>
   </section>
 
-  <footer>胡志明市<span class="dot">·</span>2026.12.25 — 12.28</footer>
+  <footer>
+    胡志明市<span class="dot">·</span>2026.12.25 — 12.28
+    <div><a class="edit-link" id="editLink" href="#">编辑行程</a></div>
+  </footer>
 </div>
+<div class="toast" id="toast"></div>
 
 <script>
+/* =========================================================
+   默认数据（KV 为空时使用）
+   ========================================================= */
 const HOTEL_Q = "A&EM Saigon Hotel, 41 Thu Khoa Huan, District 1, Ho Chi Minh City";
 
-const DAYS = [
+const DEFAULT_DAYS = [
   {
     date: "2026-12-25", label: "12.25", dow: "周五", hex: "#D9663D",
     title: "落地日 · 第一郡",
-    vb: "0 0 360 430",
     stops: [
       { t:"08:55", name:"吉隆坡 KUL T2 起飞", sub:"AK528 · 3 人 · 飞行 2 小时 10 分", tz:"+08:00", q:"Kuala Lumpur International Airport Terminal 2", tag:"flight" },
       { t:"10:05", name:"新山一机场 T2 落地", sub:"入境取行李约 70 分钟", q:"Tan Son Nhat International Airport", key:true, x:55, y:62 },
@@ -248,7 +241,6 @@ const DAYS = [
   {
     date: "2026-12-26", label: "12.26", dow: "周六", hex: "#2F8F80",
     title: "第一郡步行日",
-    vb: "0 0 360 440",
     stops: [
       { t:"08:45", name:"咖啡公寓", sub:"42 Nguyễn Huệ · 7am–10pm · 酒店 Grab 1.6 公里", q:"The Cafe Apartment 42 Nguyen Hue", key:true, x:250, y:70 },
       { t:"09:50", name:"胡志明市大剧院", sub:"步行 389 米 · 看外观", q:"Saigon Opera House", x:288, y:112 },
@@ -268,7 +260,6 @@ const DAYS = [
   {
     date: "2026-12-27", label: "12.27", dow: "周日", hex: "#6A5ACD",
     title: "咖啡与购物 · 最满的一天",
-    vb: "0 0 360 500",
     stops: [
       { t:"08:00", name:"酒店早餐", sub:"", q:HOTEL_Q, key:true, x:180, y:58 },
       { t:"09:00", name:"ThiBa 咖啡吧", sub:"Grab 1.6 公里", q:"ThiBa Coffee Ho Chi Minh City", x:242, y:92 },
@@ -291,7 +282,6 @@ const DAYS = [
   {
     date: "2026-12-28", label: "12.28", dow: "周一", hex: "#7A7F88",
     title: "返程",
-    vb: null,
     stops: [
       { t:"05:00", name:"起床", sub:"", note:true },
       { t:"05:30", name:"退房出发", sub:"Grab 7.2 公里 约 19 分钟 · 前一晚跟前台说一声早退", q:HOTEL_Q },
@@ -302,57 +292,7 @@ const DAYS = [
   }
 ];
 
-const BOOKINGS = [
-  {
-    kind:"机票 · 去程", badge:"已出票",
-    rows:[
-      ["航班","AK528 · AirAsia · 3 人"],
-      ["日期","2026 年 12 月 25 日（周五）"],
-      ["起飞","吉隆坡 KUL 第二航站楼 · 08:55（UTC+8）"],
-      ["到达","胡志明市 SGN 第二航站楼 · 10:05（UTC+7）"],
-      ["时长","2 小时 10 分 · 含 1 小时时差"]
-    ]
-  },
-  {
-    kind:"机票 · 回程", badge:"已出票",
-    rows:[
-      ["航班","AK521 · AirAsia · 3 人"],
-      ["日期","2026 年 12 月 28 日（周一）"],
-      ["起飞","胡志明市 SGN 第二航站楼 · 08:35（UTC+7）"],
-      ["到达","吉隆坡 KUL 第二航站楼 · 11:35（UTC+8）"],
-      ["时长","2 小时 · 含 1 小时时差"]
-    ]
-  },
-  {
-    kind:"酒店", badge:"已付清",
-    rows:[
-      ["名称","A&EM Saigon Hotel（Khách sạn A&EM Sài Gòn）"],
-      ["地址","41 Thủ Khoa Huân, Bến Thành, Quận 1, TP. Hồ Chí Minh"],
-      ["电话","订单未提供，建议存到手机"],
-      ["入住","12 月 25 日（周五）· 14:00 之后"],
-      ["退房","12 月 28 日（周一）· 12:00 之前"],
-      ["房型","2 间房 · 3 人 · 共 3 晚"]
-    ]
-  },
-  {
-    kind:"市内交通", badge:"无预约",
-    rows:[
-      ["方式","全程 Grab 叫车"],
-      ["机场往返","新山一 T2 ↔ 第一郡，约 20–30 分钟"],
-      ["备注","无需提前预订，落地后装好 App 即可"]
-    ]
-  },
-  {
-    kind:"门票 / 预约", badge:"无预约",
-    rows:[
-      ["状态","目前没有任何已出票的门票或预约"],
-      ["现场购票","地标 81 观景台、滨城市场无需门票"],
-      ["需订位","Pizza 4P's、L'Entrecote、安南西贡 三家餐厅"]
-    ]
-  }
-];
-
-const TODO = [
+const DEFAULT_TODO = [
   ["订 12/25 圣诞夜 Pizza 4P's 滨城店的位子","这家最难订，优先处理"],
   ["订 12/25 圣诞夜 L'Entrecote 的位子",""],
   ["订 12/27 安南西贡的位子","营业 17:00–23:00"],
@@ -365,6 +305,36 @@ const TODO = [
   ["12/27 晚跟前台说 12/28 05:30 早退",""],
   ["把酒店地址截图存到手机","给 Grab 司机看最省事"],
   ["准备电源转换头","马来西亚 G 型插头插不进越南插座"]
+];
+
+const BOOKINGS = [
+  { kind:"机票 · 去程", badge:"已出票", rows:[
+    ["航班","AK528 · AirAsia · 3 人"],
+    ["日期","2026 年 12 月 25 日（周五）"],
+    ["起飞","吉隆坡 KUL 第二航站楼 · 08:55（UTC+8）"],
+    ["到达","胡志明市 SGN 第二航站楼 · 10:05（UTC+7）"],
+    ["时长","2 小时 10 分 · 含 1 小时时差"] ] },
+  { kind:"机票 · 回程", badge:"已出票", rows:[
+    ["航班","AK521 · AirAsia · 3 人"],
+    ["日期","2026 年 12 月 28 日（周一）"],
+    ["起飞","胡志明市 SGN 第二航站楼 · 08:35（UTC+7）"],
+    ["到达","吉隆坡 KUL 第二航站楼 · 11:35（UTC+8）"],
+    ["时长","2 小时 · 含 1 小时时差"] ] },
+  { kind:"酒店", badge:"已付清", rows:[
+    ["名称","A&EM Saigon Hotel（Khách sạn A&EM Sài Gòn）"],
+    ["地址","41 Thủ Khoa Huân, Bến Thành, Quận 1, TP. Hồ Chí Minh"],
+    ["电话","订单未提供，建议存到手机"],
+    ["入住","12 月 25 日（周五）· 14:00 之后"],
+    ["退房","12 月 28 日（周一）· 12:00 之前"],
+    ["房型","2 间房 · 3 人 · 共 3 晚"] ] },
+  { kind:"市内交通", badge:"无预约", rows:[
+    ["方式","全程 Grab 叫车"],
+    ["机场往返","新山一 T2 ↔ 第一郡，约 20–30 分钟"],
+    ["备注","无需提前预订，落地后装好 App 即可"] ] },
+  { kind:"门票 / 预约", badge:"无预约", rows:[
+    ["状态","目前没有任何已出票的门票或预约"],
+    ["现场购票","地标 81 观景台、滨城市场无需门票"],
+    ["需订位","Pizza 4P's、L'Entrecote、安南西贡 三家餐厅"] ] }
 ];
 
 const TIPS = [
@@ -381,26 +351,35 @@ const TIPS = [
   ["咖啡公寓","42 Nguyễn Huệ 这栋楼对游客上楼有过管控，部分楼层需消费才能进，到了先看一楼指引。"]
 ];
 
+/* =========================================================
+   状态
+   ========================================================= */
 const TZ_HCM = "Asia/Ho_Chi_Minh";
+let STATE = { days: DEFAULT_DAYS, todo: DEFAULT_TODO };
+let DRAFT = null;
+let editing = false;
+let EVENTS = [];
+let currentEvent = null;
+let editKey = "";
+try { editKey = localStorage.getItem("tripKey") || ""; } catch(e){}
+
 const pad = n => String(n).padStart(2, "0");
+const esc = s => String(s == null ? "" : s)
+  .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+  .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
 
 function dtOf(day, stop){
-  return new Date(day.date + "T" + stop.t + ":00" + (stop.tz || "+07:00"));
+  return new Date(day.date + "T" + (stop.t || "00:00") + ":00" + (stop.tz || "+07:00"));
 }
-
 function fmtIn(date, tz){
   try{
-    return new Intl.DateTimeFormat("zh-CN", {
-      timeZone: tz, month:"2-digit", day:"2-digit",
-      hour:"2-digit", minute:"2-digit", hour12:false
-    }).format(date).replace(/\//g, ".");
+    return new Intl.DateTimeFormat("zh-CN",{timeZone:tz,month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false})
+      .format(date).replace(/\//g,".");
   }catch(e){ return ""; }
 }
-
 function mapsNav(q){
   return "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(q) + "&travelmode=driving";
 }
-
 function mapsDay(stops){
   const pts = stops.filter(s => s.q);
   if(!pts.length) return [];
@@ -416,13 +395,34 @@ function mapsDay(stops){
   const out = [];
   for(let i=0; i<pts.length-1; i+=10){
     const chunk = pts.slice(i, i+11);
-    out.push({
-      label: "第 " + (out.length+1) + " 段导航 · " + chunk[0].name + " → " + chunk[chunk.length-1].name,
-      url: build(chunk)
-    });
+    out.push({ label:"第 " + (out.length+1) + " 段导航 · " + chunk[0].name + " → " + chunk[chunk.length-1].name, url: build(chunk) });
     if(i+11 >= pts.length) break;
   }
   return out;
+}
+
+function assignCoords(day){
+  const stops = day.stops;
+  for(let i=0; i<stops.length; i++){
+    if(stops[i].x != null && stops[i].y != null) continue;
+    let p = null, n = null;
+    for(let j=i-1; j>=0; j--) if(stops[j].x != null){ p = stops[j]; break; }
+    for(let j=i+1; j<stops.length; j++) if(stops[j].x != null){ n = stops[j]; break; }
+    if(p && n){ stops[i].x = Math.round((p.x+n.x)/2); stops[i].y = Math.round((p.y+n.y)/2); }
+    else if(p){ stops[i].x = p.x + 14; stops[i].y = p.y + 20; }
+    else if(n){ stops[i].x = n.x - 14; stops[i].y = n.y - 20; }
+    else { stops[i].x = 180; stops[i].y = 60 + i*34; }
+  }
+}
+function dayVb(day){
+  const pts = day.stops.filter(s => s.x != null);
+  if(!pts.length) return "0 0 360 400";
+  const xs = pts.map(p=>p.x), ys = pts.map(p=>p.y);
+  const pad2 = 58;
+  const x0 = Math.min(...xs) - pad2, y0 = Math.min(...ys) - pad2;
+  const w = Math.max(...xs) - Math.min(...xs) + pad2*2;
+  const h = Math.max(...ys) - Math.min(...ys) + pad2*2;
+  return Math.max(0,x0) + " " + Math.max(0,y0) + " " + w + " " + h;
 }
 
 function wobbly(pts, seed){
@@ -443,23 +443,20 @@ function wobbly(pts, seed){
 function renderDayMap(el, day, idx){
   const pts = day.stops.filter(s => s.x != null);
   if(!pts.length){ el.innerHTML = ""; return; }
-  const W = 360;
-  let s = '<svg class="handmap" viewBox="' + day.vb + '" role="img" aria-label="' + day.label + ' 路线示意图">';
-  s += '<g opacity="0.35" stroke="currentColor" stroke-width="0.5">';
-  for(let y=40; y<520; y+=40){
-    s += '<line x1="0" y1="'+y+'" x2="360" y2="'+y+'" stroke-dasharray="2 8" opacity="0.25"/>';
-  }
-  s += '</g>';
+  const vb = dayVb(day);
+  const vbW = parseFloat(vb.split(" ")[2]);
+  const vbX = parseFloat(vb.split(" ")[0]);
+  let s = '<svg class="handmap" viewBox="' + vb + '" role="img" aria-label="' + esc(day.label) + ' 路线示意图">';
   s += '<path d="' + wobbly(pts, idx+1) + '" fill="none" stroke="' + day.hex +
        '" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>';
   day.stops.forEach((st, i) => {
     if(st.x == null) return;
-    const anchor = st.x > W*0.62 ? "end" : "start";
+    const anchor = st.x > vbX + vbW*0.62 ? "end" : "start";
     const dx = anchor === "end" ? -11 : 11;
     s += '<circle cx="'+st.x+'" cy="'+st.y+'" r="10" fill="'+day.hex+'" opacity="0.13"/>';
     s += '<circle cx="'+st.x+'" cy="'+st.y+'" r="3.6" fill="'+day.hex+'"/>';
     if(st.key){
-      s += '<text class="lbl-key" x="'+(st.x+dx)+'" y="'+(st.y+4)+'" text-anchor="'+anchor+'">'+st.name+'</text>';
+      s += '<text class="lbl-key" x="'+(st.x+dx)+'" y="'+(st.y+4)+'" text-anchor="'+anchor+'">'+esc(st.name)+'</text>';
     }else{
       s += '<text x="'+(st.x+dx)+'" y="'+(st.y+4)+'" text-anchor="'+anchor+'" opacity="0.75">'+(i+1)+'</text>';
     }
@@ -470,20 +467,13 @@ function renderDayMap(el, day, idx){
 
 function renderOverview(el){
   const N = {
-    airport:{x:52,y:48,l:"机场"},
-    gv:{x:120,y:26,l:"迷鹅邑"},
-    hotel:{x:176,y:178,l:"A&EM 酒店",bed:true},
-    church:{x:232,y:104,l:"新定教堂"},
-    l81:{x:312,y:150,l:"地标 81"},
-    ent:{x:286,y:236,l:"L'Entrecote"},
-    cafe:{x:250,y:132,l:"咖啡公寓"},
-    post:{x:272,y:96,l:"邮局"},
-    ben:{x:146,y:214,l:"滨城市场"},
-    bui:{x:86,y:268,l:"范五老街"},
-    thiba:{x:250,y:196,l:"ThiBa"},
-    crab:{x:300,y:250,l:"蟹肉汤粉"},
-    vin:{x:262,y:288,l:"Vincom"},
-    annam:{x:196,y:300,l:"安南西贡"}
+    airport:{x:52,y:48,l:"机场"}, gv:{x:120,y:26,l:"迷鹅邑"},
+    hotel:{x:176,y:178,l:"A&EM 酒店",bed:true}, church:{x:232,y:104,l:"新定教堂"},
+    l81:{x:312,y:150,l:"地标 81"}, ent:{x:286,y:236,l:"L'Entrecote"},
+    cafe:{x:250,y:132,l:"咖啡公寓"}, post:{x:272,y:96,l:"邮局"},
+    ben:{x:146,y:214,l:"滨城市场"}, bui:{x:86,y:268,l:"范五老街"},
+    thiba:{x:250,y:196,l:"ThiBa"}, crab:{x:300,y:250,l:"蟹肉汤粉"},
+    vin:{x:262,y:288,l:"Vincom"}, annam:{x:196,y:300,l:"安南西贡"}
   };
   const routes = [
     { c:"#D9663D", p:["airport","gv","hotel","church","l81","ent"] },
@@ -496,17 +486,14 @@ function renderOverview(el){
   for(let x=40; x<360; x+=40) s += '<line x1="'+x+'" y1="0" x2="'+x+'" y2="340" stroke-dasharray="2 9" opacity="0.16"/>';
   s += '</g>';
   routes.forEach((r, i) => {
-    const pts = r.p.map(k => N[k]);
-    s += '<path d="' + wobbly(pts, i+3) + '" fill="none" stroke="' + r.c +
+    s += '<path d="' + wobbly(r.p.map(k => N[k]), i+3) + '" fill="none" stroke="' + r.c +
          '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>';
   });
   Object.keys(N).forEach(k => {
     const n = N[k];
     if(n.bed){
       s += '<g transform="translate('+n.x+','+n.y+')" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">';
-      s += '<rect x="-10" y="-6" width="20" height="10" rx="2.5"/>';
-      s += '<path d="M-10 4 v5 M10 4 v5"/>';
-      s += '</g>';
+      s += '<rect x="-10" y="-6" width="20" height="10" rx="2.5"/><path d="M-10 4 v5 M10 4 v5"/></g>';
       s += '<text class="lbl-key" x="'+n.x+'" y="'+(n.y+22)+'" text-anchor="middle">'+n.l+'</text>';
     }else{
       s += '<circle cx="'+n.x+'" cy="'+n.y+'" r="3.4" fill="currentColor" opacity="0.55"/>';
@@ -520,88 +507,221 @@ function renderOverview(el){
 }
 
 function renderBookings(){
-  const el = document.getElementById("bookings");
-  el.innerHTML = BOOKINGS.map(b => {
-    const rows = b.rows.map(r =>
-      '<div class="bk-row"><div class="bk-k">'+r[0]+'</div><div class="bk-v">'+r[1]+'</div></div>'
-    ).join("");
-    return '<div class="bk"><div class="bk-top"><span class="bk-kind">'+b.kind+
-           '</span><span class="bk-badge">'+b.badge+'</span></div>'+rows+'</div>';
+  document.getElementById("bookings").innerHTML = BOOKINGS.map(b => {
+    const rows = b.rows.map(r => '<div class="bk-row"><div class="bk-k">'+esc(r[0])+'</div><div class="bk-v">'+esc(r[1])+'</div></div>').join("");
+    return '<div class="bk"><div class="bk-top"><span class="bk-kind">'+esc(b.kind)+'</span><span class="bk-badge">'+esc(b.badge)+'</span></div>'+rows+'</div>';
   }).join("");
 }
 
 function renderDays(){
   const el = document.getElementById("days");
-  el.innerHTML = DAYS.map((d, di) => {
+  if(editing){ el.innerHTML = renderEditor(); bindEditor(); return; }
+
+  el.innerHTML = STATE.days.map((d, di) => {
     const rows = d.stops.map((st, i) => {
-      const tzBadge = st.tz ? '<span class="tz">UTC' + st.tz.replace(":00","") + '</span>' : "";
+      const tzBadge = st.tz ? '<span class="tz">UTC' + esc(st.tz.replace(":00","")) + '</span>' : "";
       const name = st.q
-        ? '<a class="st-name" href="' + mapsNav(st.q) + '" target="_blank" rel="noopener">' + st.name + ' <span class="pin">↗</span></a>'
-        : '<span class="st-name">' + st.name + '</span>';
+        ? '<a class="st-name" href="' + esc(mapsNav(st.q)) + '" target="_blank" rel="noopener">' + esc(st.name) + ' <span class="pin">↗</span></a>'
+        : '<span class="st-name">' + esc(st.name) + '</span>';
       const tags = [];
-      if(st.book) tags.push('<span class="tag book">'+st.book+'</span>');
-      if(st.warn) tags.push('<span class="tag warn">'+st.warn+'</span>');
-      if(st.plain) tags.push('<span class="tag plain">'+st.plain+'</span>');
+      if(st.book) tags.push('<span class="tag book">'+esc(st.book)+'</span>');
+      if(st.warn) tags.push('<span class="tag warn">'+esc(st.warn)+'</span>');
+      if(st.plain) tags.push('<span class="tag plain">'+esc(st.plain)+'</span>');
       if(st.tag === "flight") tags.push('<span class="tag plain">航班</span>');
       return '<li class="stop' + (st.note ? ' note' : '') + '">' +
-             '<div class="st-time">' + st.t + tzBadge + '</div>' +
+             '<div class="st-time">' + esc(st.t) + tzBadge + '</div>' +
              '<div class="st-body">' + name +
-             (st.sub ? '<div class="st-sub">' + st.sub + '</div>' : '') +
+             (st.sub ? '<div class="st-sub">' + esc(st.sub) + '</div>' : '') +
              (tags.length ? '<div class="tags">' + tags.join("") + '</div>' : '') +
              '</div></li>';
     }).join("");
 
-    let mapBlock = "";
-    if(d.vb){
-      mapBlock = '<details class="day-map"><summary>展开当日路线图</summary>' +
-                 '<div class="mapcard"><div class="mapbox" id="dmap'+di+'"></div></div>' +
-                 '<div class="navlinks" id="dnav'+di+'"></div></details>';
-    }
+    const mapBlock = '<details class="day-map"><summary>展开当日路线图</summary>' +
+      '<div class="mapcard"><div class="mapbox" id="dmap'+di+'"></div></div>' +
+      '<div class="navlinks" id="dnav'+di+'"></div></details>';
 
     return '<section class="day" style="--dc:'+d.hex+'">' +
-           '<div class="day-head">' +
-             '<div class="day-date">'+d.label+'</div>' +
-             '<div class="day-title">'+d.dow+' · '+d.title+'</div>' +
-             '<div class="day-meta">'+d.stops.length+' 站</div>' +
-           '</div>' + mapBlock +
-           '<ol class="stops">'+rows+'</ol></section>';
+           '<div class="day-head"><div class="day-date">'+esc(d.label)+'</div>' +
+           '<div class="day-title">'+esc(d.dow)+' · '+esc(d.title)+'</div>' +
+           '<div class="day-meta">'+d.stops.length+' 站</div></div>' +
+           mapBlock + '<ol class="stops">'+rows+'</ol></section>';
   }).join("");
 
-  DAYS.forEach((d, di) => {
-    if(!d.vb) return;
-    renderDayMap(document.getElementById("dmap"+di), d, di);
-    const links = mapsDay(d.stops);
-    document.getElementById("dnav"+di).innerHTML = links.map(l =>
-      '<a class="btn" href="'+l.url+'" target="_blank" rel="noopener">'+l.label+'</a>'
-    ).join("");
+  STATE.days.forEach((d, di) => {
+    const m = document.getElementById("dmap"+di);
+    if(m) renderDayMap(m, d, di);
+    const nv = document.getElementById("dnav"+di);
+    if(nv) nv.innerHTML = mapsDay(d.stops).map(l =>
+      '<a class="btn" href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+'</a>').join("");
   });
 }
 
 function renderTodo(){
-  document.getElementById("todo").innerHTML = TODO.map(t =>
-    '<li>'+t[0]+(t[1] ? '<small>'+t[1]+'</small>' : '')+'</li>'
-  ).join("");
+  const el = document.getElementById("todoWrap");
+  if(editing){
+    el.innerHTML = '<div class="ed-day"><div class="ed-hint">一行一项，格式：内容｜备注（备注可省略）</div>' +
+      '<textarea id="todoEdit" rows="14">' +
+      esc(STATE.todo.map(t => t[1] ? t[0] + "｜" + t[1] : t[0]).join("\n")) + '</textarea></div>';
+    return;
+  }
+  el.innerHTML = '<ul class="todo">' + STATE.todo.map(t =>
+    '<li>'+esc(t[0])+(t[1] ? '<small>'+esc(t[1])+'</small>' : '')+'</li>').join("") + '</ul>';
 }
 
 function renderTips(){
   document.getElementById("tips").innerHTML = TIPS.map(t =>
-    '<dt>'+t[0]+'</dt><dd>'+t[1]+'</dd>'
-  ).join("");
+    '<dt>'+esc(t[0])+'</dt><dd>'+esc(t[1])+'</dd>').join("");
 }
 
-const EVENTS = [];
-DAYS.forEach(d => d.stops.forEach(s => {
-  if(s.note) return;
-  EVENTS.push({ when: dtOf(d, s), name: s.name, sub: s.sub || "", tz: s.tz || "+07:00" });
-}));
-EVENTS.sort((a,b) => a.when - b.when);
+function renderEditor(){
+  let h = '<div class="ed-bar">' +
+    '<button class="primary" data-ed="save">保存</button>' +
+    '<button data-ed="cancel">取消</button>' +
+    '<button class="danger" data-ed="reset">恢复默认</button></div>';
+  h += '<div class="ed-hint">改完点保存，所有人立刻看到新版本。点「恢复默认」会清空已保存的修改，回到最初那份行程。</div>';
 
-let currentEvent = null;
+  DRAFT.days.forEach((d, di) => {
+    h += '<div class="ed-day" style="border-left:4px solid '+d.hex+'">';
+    h += '<div class="ed-day-head"><span class="dt">'+esc(d.label)+' '+esc(d.dow)+'</span>' +
+         '<input data-ed="title" data-d="'+di+'" value="'+esc(d.title)+'" placeholder="当天标题"></div>';
+    d.stops.forEach((st, si) => {
+      h += '<div class="ed-row">' +
+        '<input class="ed-time" data-ed="t" data-d="'+di+'" data-s="'+si+'" value="'+esc(st.t)+'" placeholder="09:00">' +
+        '<div class="ed-fields">' +
+          '<input data-ed="name" data-d="'+di+'" data-s="'+si+'" value="'+esc(st.name)+'" placeholder="地点名称">' +
+          '<input data-ed="sub" data-d="'+di+'" data-s="'+si+'" value="'+esc(st.sub||"")+'" placeholder="备注（可选）">' +
+        '</div>' +
+        '<div class="ed-acts">' +
+          '<button data-ed="up" data-d="'+di+'" data-s="'+si+'">↑</button>' +
+          '<button data-ed="down" data-d="'+di+'" data-s="'+si+'">↓</button>' +
+          '<button data-ed="del" data-d="'+di+'" data-s="'+si+'">✕</button>' +
+        '</div></div>';
+    });
+    h += '<button class="ed-add" data-ed="add" data-d="'+di+'">+ 添加一站</button>';
+    h += '</div>';
+  });
+  return h;
+}
+
+function bindEditor(){
+  const root = document.getElementById("days");
+  root.querySelectorAll("[data-ed]").forEach(el => {
+    const act = el.dataset.ed;
+    if(act === "save" || act === "cancel" || act === "reset"){
+      el.addEventListener("click", () => {
+        if(act === "save") saveAll();
+        if(act === "cancel"){ editing = false; DRAFT = null; renderAll(); }
+        if(act === "reset") resetAll();
+      });
+      return;
+    }
+    if(act === "add" || act === "up" || act === "down" || act === "del"){
+      el.addEventListener("click", () => {
+        const di = +el.dataset.d, si = +el.dataset.s;
+        const stops = DRAFT.days[di].stops;
+        if(act === "add"){
+          stops.push({ t:"", name:"", sub:"", q:"" });
+        }else if(act === "del"){
+          stops.splice(si, 1);
+        }else if(act === "up" && si > 0){
+          [stops[si-1], stops[si]] = [stops[si], stops[si-1]];
+        }else if(act === "down" && si < stops.length-1){
+          [stops[si+1], stops[si]] = [stops[si], stops[si+1]];
+        }
+        renderDays();
+        return;
+      });
+      return;
+    }
+    el.addEventListener("input", () => {
+      const di = +el.dataset.d, si = el.dataset.s != null ? +el.dataset.s : null;
+      if(act === "title"){ DRAFT.days[di].title = el.value; return; }
+      const st = DRAFT.days[di].stops[si];
+      if(act === "t") st.t = el.value.trim();
+      if(act === "name") st.name = el.value;
+      if(act === "sub") st.sub = el.value;
+    });
+  });
+}
+
+function collectTodo(){
+  const ta = document.getElementById("todoEdit");
+  if(!ta) return;
+  DRAFT.todo = ta.value.split("\n").map(l => l.trim()).filter(Boolean).map(l => {
+    const i = l.indexOf("｜");
+    return i === -1 ? [l, ""] : [l.slice(0,i).trim(), l.slice(i+1).trim()];
+  });
+}
+
+function toast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("on");
+  clearTimeout(t._h);
+  t._h = setTimeout(() => t.classList.remove("on"), 2200);
+}
+
+async function saveAll(){
+  collectTodo();
+  DRAFT.days.forEach(assignCoords);
+  try{
+    const r = await fetch("/api/itinerary", {
+      method: "PUT",
+      headers: { "content-type": "application/json", "authorization": "Bearer " + editKey },
+      body: JSON.stringify(DRAFT)
+    });
+    if(r.status === 401){
+      editKey = "";
+      try{ localStorage.removeItem("tripKey"); }catch(e){}
+      toast("密码不对，请重新输入");
+      return;
+    }
+    if(!r.ok){ toast("保存失败，请稍后再试"); return; }
+    STATE = DRAFT;
+    DRAFT = null;
+    editing = false;
+    renderAll();
+    toast("已保存，所有人看到的就是新版");
+  }catch(e){
+    toast("网络不通，保存失败");
+  }
+}
+
+async function resetAll(){
+  if(!confirm("清空所有修改，回到最初那份行程？")) return;
+  try{
+    const r = await fetch("/api/itinerary", {
+      method: "DELETE",
+      headers: { "authorization": "Bearer " + editKey }
+    });
+    if(r.status === 401){
+      editKey = "";
+      try{ localStorage.removeItem("tripKey"); }catch(e){}
+      toast("密码不对，请重新输入");
+      return;
+    }
+    STATE = structuredClone({ days: DEFAULT_DAYS, todo: DEFAULT_TODO });
+    DRAFT = null;
+    editing = false;
+    renderAll();
+    toast("已恢复默认");
+  }catch(e){
+    toast("网络不通，操作失败");
+  }
+}
+
+function buildEvents(){
+  EVENTS = [];
+  STATE.days.forEach(d => d.stops.forEach(s => {
+    if(s.note || !s.t) return;
+    EVENTS.push({ when: dtOf(d, s), name: s.name, sub: s.sub || "", tz: s.tz || "+07:00" });
+  }));
+  EVENTS.sort((a,b) => a.when - b.when);
+}
 
 function tick(){
   const now = new Date();
-  let next = EVENTS.find(e => e.when > now);
-
+  const next = EVENTS.find(e => e.when > now);
   const tEl = document.getElementById("nowTitle");
   const sEl = document.getElementById("nowSub");
   const zEl = document.getElementById("nowTz");
@@ -613,23 +733,19 @@ function tick(){
     ["cdD","cdH","cdM","cdS"].forEach(id => document.getElementById(id).textContent = "0");
     return;
   }
-
   if(currentEvent !== next){
     currentEvent = next;
     tEl.textContent = next.name;
     sEl.textContent = next.sub || "";
     const localTz = Intl.DateTimeFormat().resolvedOptions().timeZone || "本地";
-    zEl.innerHTML =
-      "胡志明市 " + fmtIn(next.when, TZ_HCM) + "（UTC+7）" +
-      "<br>你的本地时间 " + fmtIn(next.when, localTz) + "（" + localTz + "）";
+    zEl.innerHTML = "胡志明市 " + fmtIn(next.when, TZ_HCM) + "（UTC+7）<br>你的本地时间 " +
+      fmtIn(next.when, localTz) + "（" + esc(localTz) + "）";
   }
-
   let diff = Math.max(0, next.when - now);
-  const d = Math.floor(diff / 86400000); diff -= d * 86400000;
-  const h = Math.floor(diff / 3600000);  diff -= h * 3600000;
-  const m = Math.floor(diff / 60000);    diff -= m * 60000;
-  const s = Math.floor(diff / 1000);
-
+  const d = Math.floor(diff/86400000); diff -= d*86400000;
+  const h = Math.floor(diff/3600000);  diff -= h*3600000;
+  const m = Math.floor(diff/60000);    diff -= m*60000;
+  const s = Math.floor(diff/1000);
   document.getElementById("cdD").textContent = d;
   document.getElementById("cdH").textContent = pad(h);
   document.getElementById("cdM").textContent = pad(m);
@@ -644,15 +760,65 @@ function applyTheme(){
   if(meta) meta.setAttribute("content", dark ? "#111318" : "#FBF7EF");
 }
 
-applyTheme();
-renderOverview(document.getElementById("overviewMap"));
-renderBookings();
-renderDays();
-renderTodo();
-renderTips();
-tick();
-setInterval(tick, 1000);
-setInterval(applyTheme, 60000);
+function startEdit(){
+  if(!editKey){
+    const k = prompt("输入编辑密码");
+    if(!k) return;
+    editKey = k.trim();
+    try{ localStorage.setItem("tripKey", editKey); }catch(e){}
+  }
+  DRAFT = structuredClone(STATE);
+  editing = true;
+  currentEvent = null;
+  renderAll();
+  window.scrollTo({ top: document.getElementById("days").offsetTop - 20, behavior: "smooth" });
+}
+
+function renderAll(){
+  document.getElementById("dayNote").textContent = editing
+    ? "编辑模式：直接改文字，改完点上面的保存。"
+    : "所有时间均为胡志明市时间（UTC+7），比吉隆坡慢 1 小时。点地点名可唤起 Google 地图导航。";
+  document.getElementById("todoNote").textContent = editing
+    ? "编辑模式：一行一项。"
+    : "纯清单，不做勾选——多人打开看到的状态不会同步。";
+  document.getElementById("editLink").textContent = editing ? "退出编辑" : "编辑行程";
+  renderDays();
+  renderTodo();
+  buildEvents();
+  tick();
+}
+
+async function init(){
+  applyTheme();
+  renderOverview(document.getElementById("overviewMap"));
+  renderBookings();
+  renderTips();
+  renderAll();
+
+  try{
+    const r = await fetch("/api/itinerary", { cache: "no-store" });
+    if(r.ok){
+      const j = await r.json();
+      if(j && j.data && Array.isArray(j.data.days) && j.data.days.length){
+        STATE = j.data;
+        if(!Array.isArray(STATE.todo)) STATE.todo = DEFAULT_TODO;
+        STATE.days.forEach(assignCoords);
+        renderAll();
+      }
+    }
+  }catch(e){ /* 离线时用内置默认数据 */ }
+
+  document.getElementById("editLink").addEventListener("click", e => {
+    e.preventDefault();
+    if(editing){ editing = false; DRAFT = null; renderAll(); }
+    else startEdit();
+  });
+
+  setInterval(tick, 1000);
+  setInterval(applyTheme, 60000);
+}
+
+init();
 </script>
 </body>
 </html>
